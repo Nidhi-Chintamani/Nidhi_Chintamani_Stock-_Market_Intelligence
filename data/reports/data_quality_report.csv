@@ -1,0 +1,6 @@
+Ticker,Original_Rows,Final_Rows,Removed_Rows,Duplicate_Dates,Missing_Values_Before_Cleaning,Invalid_Prices,Invalid_Volume,Invalid_OHLC,First_Date,Last_Date
+HDFCBANK.NS,1482,1482,0,0,0,0,0,0,2020-12-14,2026-12-11
+ICICIBANK.NS,1482,1482,0,0,0,0,0,0,2020-12-14,2026-12-11
+INFY.NS,1482,1482,0,0,0,0,0,0,2020-12-14,2026-12-11
+RELIANCE.NS,1482,1482,0,0,0,0,0,0,2020-12-14,2026-12-11
+TCS.NS,1482,1482,0,0,0,0,0,0,2020-12-14,2026-12-11

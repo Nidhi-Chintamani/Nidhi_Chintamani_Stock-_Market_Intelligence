@@ -29,7 +29,7 @@ TRAIN_PATH = (
 REPORT_DIR = ROOT / "data/reports/modeling"
 REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
-TARGET = "Target_5D"
+TARGET = "Target_1D"
 
 RANDOM_STATE = 42
 N_SPLITS = 3
@@ -39,9 +39,9 @@ N_ITER = 12
 EXCLUDE_COLUMNS = [
     "Date",
     "Ticker",
-    "Future_Close_5D",
-    "Forward_Return_5D",
-    "Target_5D",
+    "Future_Close_1D",
+    "Forward_Return_1D",
+    "Target_1D",
 ]
 
 logging.basicConfig(

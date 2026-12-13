@@ -36,14 +36,14 @@ REPORT_DIR.mkdir(parents=True, exist_ok=True)
 TRAIN_FILE = DATA_DIR / "train_dataset.csv"
 TEST_FILE = DATA_DIR / "test_dataset.csv"
 
-TARGET = "Target_5D"
+TARGET = "Target_1D"
 
 EXCLUDED_FEATURES = [
     "Date",
     "Ticker",
-    "Target_5D",
-    "Forward_Return_5D",
-    "Future_Close_5D"
+    "Target_1D",
+    "Forward_Return_1D",
+    "Future_Close_1D"
 ]
 
 

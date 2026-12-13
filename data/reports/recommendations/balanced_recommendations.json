@@ -1,0 +1,61 @@
+{
+  "profile": "balanced",
+  "disclaimer": "Research prototype, not personalized financial advice",
+  "stocks": [
+    {
+      "Ticker": "HDFCBANK.NS",
+      "probability_up": 0.5770019835019454,
+      "volatility": 0.2622984487056813,
+      "drawdown": -0.007606043087902803,
+      "momentum": 0.007066715075078722,
+      "eligible": true,
+      "score": 0.4381613165323601,
+      "profile": "balanced",
+      "reason": "Passes probability, volatility, and drawdown filters"
+    },
+    {
+      "Ticker": "RELIANCE.NS",
+      "probability_up": 0.5311529217898833,
+      "volatility": 0.20190407818511957,
+      "drawdown": -0.07985962175862737,
+      "momentum": 0.0032199540805752935,
+      "eligible": true,
+      "score": 0.4261616314820903,
+      "profile": "balanced",
+      "reason": "Passes probability, volatility, and drawdown filters"
+    },
+    {
+      "Ticker": "INFY.NS",
+      "probability_up": 0.5781283717120622,
+      "volatility": 0.34166683443683493,
+      "drawdown": -0.03895278330630081,
+      "momentum": -0.003290085565476164,
+      "eligible": true,
+      "score": 0.41974379329902123,
+      "profile": "balanced",
+      "reason": "Passes probability, volatility, and drawdown filters"
+    },
+    {
+      "Ticker": "ICICIBANK.NS",
+      "probability_up": 0.5180282826459145,
+      "volatility": 0.31068702248931834,
+      "drawdown": -0.006587131770670052,
+      "momentum": 0.01170782940945414,
+      "eligible": true,
+      "score": 0.40038908564792985,
+      "profile": "balanced",
+      "reason": "Passes probability, volatility, and drawdown filters"
+    },
+    {
+      "Ticker": "TCS.NS",
+      "probability_up": 0.5130217445136187,
+      "volatility": 0.3608598127255521,
+      "drawdown": -0.01722981891709985,
+      "momentum": -0.012014155632556367,
+      "eligible": true,
+      "score": 0.38073466302193204,
+      "profile": "balanced",
+      "reason": "Passes probability, volatility, and drawdown filters"
+    }
+  ]
+}

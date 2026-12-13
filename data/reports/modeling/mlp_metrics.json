@@ -1,0 +1,13 @@
+{
+  "model": "MLP Neural Network",
+  "accuracy": 0.4832684824902724,
+  "balanced_accuracy": 0.49556618306618305,
+  "f1_score": 0.5376044568245125,
+  "roc_auc": 0.4949031824031824,
+  "feature_count": 45,
+  "hidden_layer_sizes": [
+    64,
+    32
+  ],
+  "early_stopping": true
+}

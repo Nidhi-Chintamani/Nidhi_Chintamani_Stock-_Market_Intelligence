@@ -38,7 +38,7 @@ TRAIN_FILE = DATA_DIR / "train_dataset.csv"
 
 REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
-TARGET = "Target_5D"
+TARGET = "Target_1D"
 
 N_SPLITS = 3
 PURGE_DAYS = 5
@@ -48,9 +48,9 @@ RANDOM_STATE = 42
 EXCLUDED_COLUMNS = [
     "Date",
     "Ticker",
-    "Target_5D",
-    "Forward_Return_5D",
-    "Future_Close_5D"
+    "Target_1D",
+    "Forward_Return_1D",
+    "Future_Close_1D"
 ]
 
 

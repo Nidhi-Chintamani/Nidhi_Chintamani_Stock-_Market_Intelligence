@@ -10,7 +10,7 @@ INPUT_FILE = Path("data/processed/features/all_stocks_features.csv")
 OUTPUT_DIR = Path("data/processed/modeling")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-HORIZON = 5
+HORIZON = 1
 
 
 def prepare_dataset():
@@ -30,32 +30,32 @@ def prepare_dataset():
     ).reset_index(drop=True)
 
     # Future closing price within each stock
-    df["Future_Close_5D"] = (
+    df["Future_Close_1D"] = (
         df.groupby("Ticker")["Close"].shift(-HORIZON)
     )
 
     # Future return: used to generate the target
-    df["Forward_Return_5D"] = (
-        df["Future_Close_5D"] / df["Close"] - 1
+    df["Forward_Return_1D"] = (
+        df["Future_Close_1D"] / df["Close"] - 1
     )
 
     # Classification target
-    df["Target_5D"] = (
-        df["Forward_Return_5D"] > 0
+    df["Target_1D"] = (
+        df["Forward_Return_1D"] > 0
     ).astype("int")
 
     # Last 5 rows of each ticker have no future target
     df = df.dropna(
-        subset=["Future_Close_5D", "Forward_Return_5D"]
+        subset=["Future_Close_1D", "Forward_Return_1D"]
     )
 
     # Metadata and future information must not be model features
     excluded_columns = [
         "Date",
         "Ticker",
-        "Future_Close_5D",
-        "Forward_Return_5D",
-        "Target_5D"
+        "Future_Close_1D",
+        "Forward_Return_1D",
+        "Target_1D"
     ]
 
     feature_columns = [
@@ -76,9 +76,9 @@ def prepare_dataset():
     print("Stocks:", df["Ticker"].nunique())
     print("Features:", len(feature_columns))
     print("Target distribution:")
-    print(df["Target_5D"].value_counts())
+    print(df["Target_1D"].value_counts())
     print("\nTarget percentage:")
-    print(df["Target_5D"].value_counts(normalize=True) * 100)
+    print(df["Target_1D"].value_counts(normalize=True) * 100)
 
     print("\nFeature columns:")
     print(feature_columns)

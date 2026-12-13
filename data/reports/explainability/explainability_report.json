@@ -1,0 +1,68 @@
+{
+    "model": "XGBoost",
+    "method": "SHAP Permutation Explainer",
+    "output_space": "Upward class probability",
+    "prediction_horizon": "1 trading day",
+    "observations_explained": 105,
+    "stocks_explained": 5,
+    "top_10_features": [
+        {
+            "feature": "STOCH_D",
+            "mean_absolute_shap": 0.02538134808341662,
+            "mean_shap": 0.004910530352876304
+        },
+        {
+            "feature": "Lag_Return_1",
+            "mean_absolute_shap": 0.023097532862708676,
+            "mean_shap": 0.005883735523337409
+        },
+        {
+            "feature": "Volume_Change",
+            "mean_absolute_shap": 0.02178640891540618,
+            "mean_shap": -0.0009044288737433321
+        },
+        {
+            "feature": "Daily_Return",
+            "mean_absolute_shap": 0.020051210291328878,
+            "mean_shap": -0.0035684430088315645
+        },
+        {
+            "feature": "Lag_Return_20",
+            "mean_absolute_shap": 0.019834543582229382,
+            "mean_shap": 0.004811597689986225
+        },
+        {
+            "feature": "Lag_Return_5",
+            "mean_absolute_shap": 0.019665510810556865,
+            "mean_shap": -0.008735436788627074
+        },
+        {
+            "feature": "Gap_Return",
+            "mean_absolute_shap": 0.019044134298960364,
+            "mean_shap": -0.0004622175494829813
+        },
+        {
+            "feature": "ROC_12",
+            "mean_absolute_shap": 0.017354296271290103,
+            "mean_shap": 0.005912161876757939
+        },
+        {
+            "feature": "BB_WIDTH",
+            "mean_absolute_shap": 0.015712280838262472,
+            "mean_shap": -0.006425805205390567
+        },
+        {
+            "feature": "MACD_Histogram",
+            "mean_absolute_shap": 0.014817811854538461,
+            "mean_shap": -0.001133775819625171
+        }
+    ],
+    "additivity_validated": true,
+    "data_source": "Historical test dataset",
+    "limitations": [
+        "SHAP explains model behavior, not causality.",
+        "Feature importance depends on background data.",
+        "Historical predictions are not live signals.",
+        "Model explanations do not establish profitability."
+    ]
+}

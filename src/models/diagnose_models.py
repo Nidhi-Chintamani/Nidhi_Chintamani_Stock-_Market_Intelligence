@@ -27,7 +27,7 @@ FULL_FILE = DATA_DIR / "stock_prediction_dataset.csv"
 
 REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
-TARGET = "Target_5D"
+TARGET = "Target_1D"
 
 MODEL_FILES = {
     "Logistic Regression": "logistic_regression_predictions.csv",
@@ -118,7 +118,7 @@ def check_target_distribution(train, test):
 def check_target_alignment(full):
 
     required_columns = [
-        "Forward_Return_5D",
+        "Forward_Return_1D",
         TARGET
     ]
 
@@ -129,10 +129,10 @@ def check_target_alignment(full):
                 f"Missing target validation column: {col}"
             )
 
-    valid = full["Forward_Return_5D"].notna()
+    valid = full["Forward_Return_1D"].notna()
 
     recalculated_target = (
-        full.loc[valid, "Forward_Return_5D"] > 0
+        full.loc[valid, "Forward_Return_1D"] > 0
     ).astype(int)
 
     actual_target = full.loc[valid, TARGET].astype(int)
@@ -142,7 +142,7 @@ def check_target_alignment(full):
     )
 
     results = {
-        "method": "Forward_Return_5D versus Target_5D",
+        "method": "Forward_Return_1D versus Target_1D",
         "rows_checked": int(valid.sum()),
         "mismatches": mismatches,
         "passed": mismatches == 0

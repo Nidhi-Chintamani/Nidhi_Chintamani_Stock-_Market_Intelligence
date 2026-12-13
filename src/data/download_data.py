@@ -10,6 +10,7 @@ from config.settings import (
     START_DATE,
     END_DATE,
     RAW_DATA_DIR,
+    BENCHMARK_TICKER,
 )
 
 Path(RAW_DATA_DIR).mkdir(parents=True, exist_ok=True)
@@ -94,6 +95,10 @@ def main():
 
         if stock_df is not None:
             all_stocks.append(stock_df)
+
+    benchmark_df = download_stock_data(BENCHMARK_TICKER)
+    if benchmark_df is None:
+        raise RuntimeError("Benchmark data could not be downloaded.")
 
     if not all_stocks:
         raise RuntimeError("No stock data downloaded.")

@@ -1,0 +1,103 @@
+{
+  "workflow": "stock-market-research",
+  "agents": [
+    {
+      "name": "data_acquisition",
+      "status": "ok",
+      "output": {
+        "stocks": 5,
+        "quality_rows": 5,
+        "report": "(5, 11)"
+      },
+      "errors": []
+    },
+    {
+      "name": "indicator_engineering",
+      "status": "ok",
+      "output": {
+        "rows": 7410,
+        "features": 47,
+        "tickers": 5
+      },
+      "errors": []
+    },
+    {
+      "name": "market_prediction",
+      "status": "ok",
+      "output": {
+        "model": "XGBoost",
+        "roc_auc": 0.5087823212823213,
+        "target": "Target_1D"
+      },
+      "errors": []
+    },
+    {
+      "name": "explainability",
+      "status": "ok",
+      "output": {
+        "top_features": [
+          "STOCH_D",
+          "Lag_Return_1",
+          "Volume_Change",
+          "Daily_Return",
+          "Lag_Return_20"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "name": "forecasting",
+      "status": "ok",
+      "output": {
+        "model": "ARIMA(1,0,0)",
+        "stocks": 5,
+        "mean_mae": 0.011717032864881457,
+        "mean_rmse": 0.016134580633871964,
+        "mean_baseline_mae": 0.011688026611345454
+      },
+      "errors": []
+    },
+    {
+      "name": "portfolio",
+      "status": "ok",
+      "output": {
+        "best_strategy": "risk_adjusted",
+        "sharpe": 0.1368334958760549,
+        "benchmark": {
+          "strategy": "NIFTY 50 benchmark",
+          "annual_return": 0.04409340786081273,
+          "annual_volatility": 0.1392292487542368,
+          "sharpe": -0.11424748952905073,
+          "max_drawdown": -0.15560104443414835,
+          "cumulative_return": 0.04141888236256386
+        }
+      },
+      "errors": []
+    },
+    {
+      "name": "recommendation",
+      "status": "ok",
+      "output": {
+        "profile": "balanced",
+        "ranked_stocks": [
+          "HDFCBANK.NS",
+          "RELIANCE.NS",
+          "INFY.NS",
+          "ICICIBANK.NS",
+          "TCS.NS"
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "supervisor": {
+    "status": "ready_for_human_review",
+    "failed_agents": []
+  },
+  "human_oversight": [
+    "Review data coverage and ticker validity",
+    "Check model metrics before using predictions",
+    "Confirm portfolio constraints and transaction costs",
+    "Treat recommendations as research output, not personal advice"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+    "method": "RandomizedSearchCV",
+    "scoring": "roc_auc",
+    "n_splits": 3,
+    "gap": 5,
+    "n_iter": 12,
+    "preprocessing": "Fold-level median imputation",
+    "feature_columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Adj Close",
+        "Volume",
+        "Daily_Return",
+        "Log_Return",
+        "Rolling_Volatility_20",
+        "SMA_10",
+        "SMA_20",
+        "SMA_50",
+        "SMA_100",
+        "SMA_200",
+        "EMA_12",
+        "EMA_26",
+        "MACD",
+        "MACD_Signal",
+        "MACD_Histogram",
+        "ADX_14",
+        "PLUS_DI_14",
+        "MINUS_DI_14",
+        "RSI_14",
+        "ROC_12",
+        "STOCH_K",
+        "STOCH_D",
+        "WILLIAMS_R",
+        "BB_MIDDLE",
+        "BB_UPPER",
+        "BB_LOWER",
+        "BB_WIDTH",
+        "ATR_14",
+        "Rolling_Std_20",
+        "OBV",
+        "Volume_MA_20",
+        "Volume_Change",
+        "MFI_14",
+        "Lag_Return_1",
+        "Lag_Return_5",
+        "Lag_Return_20",
+        "Rolling_Max_20",
+        "Rolling_Drawdown_20",
+        "Gap_Return",
+        "Open_Close_Return",
+        "Close_SMA20_Ratio"
+    ],
+    "results": {
+        "Random Forest": {
+            "best_score": 0.5179165877508308,
+            "best_params": {
+                "model__n_estimators": 200,
+                "model__min_samples_split": 10,
+                "model__min_samples_leaf": 10,
+                "model__max_features": "log2",
+                "model__max_depth": 3,
+                "model__class_weight": null
+            }
+        },
+        "XGBoost": {
+            "best_score": 0.5204210557287068,
+            "best_params": {
+                "model__subsample": 1.0,
+                "model__reg_lambda": 10,
+                "model__reg_alpha": 0,
+                "model__n_estimators": 500,
+                "model__min_child_weight": 5,
+                "model__max_depth": 6,
+                "model__learning_rate": 0.03,
+                "model__colsample_bytree": 1.0
+            }
+        }
+    }
+}

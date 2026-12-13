@@ -11,6 +11,8 @@ TICKERS = [
     "ICICIBANK.NS",
 ]
 
+BENCHMARK_TICKER = "^NSEI"
+
 # Historical data window: six calendar years
 END_DATE = pd.Timestamp(date.today()) + pd.Timedelta(days=1)
 START_DATE = END_DATE - pd.DateOffset(years=6)

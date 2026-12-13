@@ -1,0 +1,6 @@
+,accuracy,accuracy,balanced_accuracy,balanced_accuracy,precision,precision,recall,recall,f1_score,f1_score,roc_auc,roc_auc
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,
+Logistic Regression,0.4992,0.0116,0.501,0.0087,0.5069,0.0175,0.52,0.1343,0.5066,0.0684,0.5164,0.0104
+Random Forest,0.4982,0.0009,0.5014,0.0037,0.5092,0.0207,0.437,0.1093,0.4638,0.0549,0.51,0.0136
+XGBoost,0.507,0.0064,0.5097,0.0039,0.5168,0.014,0.4823,0.1142,0.4931,0.0558,0.5187,0.0071

@@ -1,0 +1,20 @@
+{
+    "validation_method": "Expanding window TimeSeriesSplit",
+    "n_splits": 3,
+    "purge_days": 5,
+    "feature_count": 45,
+    "stocks": [
+        "HDFCBANK.NS",
+        "ICICIBANK.NS",
+        "INFY.NS",
+        "RELIANCE.NS",
+        "TCS.NS"
+    ],
+    "training_rows": 5125,
+    "validation_models": [
+        "Logistic Regression",
+        "Random Forest",
+        "XGBoost"
+    ],
+    "test_dataset_used": false
+}

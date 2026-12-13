@@ -1,0 +1,362 @@
+[
+    {
+        "ticker": "TCS.NS",
+        "date": "2026-12-10",
+        "prediction": "UP",
+        "probability_up": 0.799373209476471,
+        "probability_down": 0.20062679052352905,
+        "base_probability": 0.5436819276213646,
+        "top_positive_features": [
+            {
+                "feature": "MACD_Histogram",
+                "feature_value": 12.465847715166397,
+                "shap_value": 0.10039305686950684,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Volume_Change",
+                "feature_value": -0.39978196039546054,
+                "shap_value": 0.06116006866097448,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Lag_Return_5",
+                "feature_value": -0.008841156244866921,
+                "shap_value": 0.03879187852144242,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Daily_Return",
+                "feature_value": -0.00850349140131823,
+                "shap_value": 0.034457311928272255,
+                "impact": "Positive"
+            },
+            {
+                "feature": "SMA_200",
+                "feature_value": 2355.0754968261717,
+                "shap_value": 0.03117732122540473,
+                "impact": "Positive"
+            }
+        ],
+        "top_negative_features": [
+            {
+                "feature": "BB_WIDTH",
+                "feature_value": 0.1822807166084792,
+                "shap_value": -0.027778048664331506,
+                "impact": "Negative"
+            },
+            {
+                "feature": "MACD",
+                "feature_value": 67.20257380015164,
+                "shap_value": -0.01788390427827835,
+                "impact": "Negative"
+            },
+            {
+                "feature": "ADX_14",
+                "feature_value": 27.161270389676766,
+                "shap_value": -0.0121679718792439,
+                "impact": "Negative"
+            },
+            {
+                "feature": "RSI_14",
+                "feature_value": 63.26067516780059,
+                "shap_value": -0.011912870705127698,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Close",
+                "feature_value": 2670.10009765625,
+                "shap_value": -0.01184879973530778,
+                "impact": "Negative"
+            }
+        ]
+    },
+    {
+        "ticker": "INFY.NS",
+        "date": "2026-12-10",
+        "prediction": "UP",
+        "probability_up": 0.5645348429679871,
+        "probability_down": 0.43546515703201294,
+        "base_probability": 0.5436819276213646,
+        "top_positive_features": [
+            {
+                "feature": "OBV",
+                "feature_value": -30093108.0,
+                "shap_value": 0.04066760703921324,
+                "impact": "Positive"
+            },
+            {
+                "feature": "ATR_14",
+                "feature_value": 36.90367361130456,
+                "shap_value": 0.039599843025207526,
+                "impact": "Positive"
+            },
+            {
+                "feature": "MFI_14",
+                "feature_value": 80.19549841206532,
+                "shap_value": 0.02189514070749282,
+                "impact": "Positive"
+            },
+            {
+                "feature": "MACD_Histogram",
+                "feature_value": 8.794863521627885,
+                "shap_value": 0.019651958644390066,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Close",
+                "feature_value": 1228.0,
+                "shap_value": 0.015500275790691354,
+                "impact": "Positive"
+            }
+        ],
+        "top_negative_features": [
+            {
+                "feature": "MINUS_DI_14",
+                "feature_value": 12.66453672130861,
+                "shap_value": -0.03230926826596259,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Open_Close_Return",
+                "feature_value": -0.008798146903918003,
+                "shap_value": -0.031238380968570734,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Lag_Return_1",
+                "feature_value": 0.019448306566238305,
+                "shap_value": -0.021554049551486987,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Lag_Return_20",
+                "feature_value": 0.0007798496084410189,
+                "shap_value": -0.01714177131652833,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Volume",
+                "feature_value": 8234536.0,
+                "shap_value": -0.016392899155616758,
+                "impact": "Negative"
+            }
+        ]
+    },
+    {
+        "ticker": "RELIANCE.NS",
+        "date": "2026-12-10",
+        "prediction": "UP",
+        "probability_up": 0.7865917086601257,
+        "probability_down": 0.21340829133987427,
+        "base_probability": 0.5436819276213646,
+        "top_positive_features": [
+            {
+                "feature": "Lag_Return_1",
+                "feature_value": -0.0016577132185566779,
+                "shap_value": 0.0625415793061257,
+                "impact": "Positive"
+            },
+            {
+                "feature": "STOCH_K",
+                "feature_value": 2.9992504282578913,
+                "shap_value": 0.0493964594602585,
+                "impact": "Positive"
+            },
+            {
+                "feature": "MFI_14",
+                "feature_value": 20.648575092818916,
+                "shap_value": 0.036988350301981054,
+                "impact": "Positive"
+            },
+            {
+                "feature": "ADX_14",
+                "feature_value": 29.143811041805353,
+                "shap_value": 0.03194320410490037,
+                "impact": "Positive"
+            },
+            {
+                "feature": "ROC_12",
+                "feature_value": -5.344185875046259,
+                "shap_value": 0.027831324785947742,
+                "impact": "Positive"
+            }
+        ],
+        "top_negative_features": [
+            {
+                "feature": "Close_SMA20_Ratio",
+                "feature_value": -0.05483057321069795,
+                "shap_value": -0.04132821112871177,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Volume",
+                "feature_value": 20770090.0,
+                "shap_value": -0.016216965615749368,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Open_Close_Return",
+                "feature_value": -0.03165222439086168,
+                "shap_value": -0.0149534699320793,
+                "impact": "Negative"
+            },
+            {
+                "feature": "PLUS_DI_14",
+                "feature_value": 13.08184515528264,
+                "shap_value": -0.012898121476173363,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Gap_Return",
+                "feature_value": -0.0032455647587649183,
+                "shap_value": -0.010406361818313559,
+                "impact": "Negative"
+            }
+        ]
+    },
+    {
+        "ticker": "HDFCBANK.NS",
+        "date": "2026-12-10",
+        "prediction": "DOWN",
+        "probability_up": 0.3677757680416107,
+        "probability_down": 0.6322242319583893,
+        "base_probability": 0.5436819276213646,
+        "top_positive_features": [
+            {
+                "feature": "Lag_Return_1",
+                "feature_value": -0.0050522726957354935,
+                "shap_value": 0.04013506576418879,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Volume_MA_20",
+                "feature_value": 34947181.85,
+                "shap_value": 0.01751448199152944,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Volume",
+                "feature_value": 23576197.0,
+                "shap_value": 0.016859316974878302,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Open_Close_Return",
+                "feature_value": -0.006167796890793942,
+                "shap_value": 0.013065356016159047,
+                "impact": "Positive"
+            },
+            {
+                "feature": "SMA_50",
+                "feature_value": 768.3609997558593,
+                "shap_value": 0.00968008711934093,
+                "impact": "Positive"
+            }
+        ],
+        "top_negative_features": [
+            {
+                "feature": "ROC_12",
+                "feature_value": 4.426511707920877,
+                "shap_value": -0.03571244999766349,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Lag_Return_5",
+                "feature_value": 0.004486366575082501,
+                "shap_value": -0.029417522400617596,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Gap_Return",
+                "feature_value": -0.00830930433586985,
+                "shap_value": -0.025655579268932333,
+                "impact": "Negative"
+            },
+            {
+                "feature": "MINUS_DI_14",
+                "feature_value": 14.986503837721768,
+                "shap_value": -0.025113942921161647,
+                "impact": "Negative"
+            },
+            {
+                "feature": "PLUS_DI_14",
+                "feature_value": 29.913370438662,
+                "shap_value": -0.023403768539428715,
+                "impact": "Negative"
+            }
+        ]
+    },
+    {
+        "ticker": "ICICIBANK.NS",
+        "date": "2026-12-10",
+        "prediction": "DOWN",
+        "probability_up": 0.4347403049468994,
+        "probability_down": 0.5652596950531006,
+        "base_probability": 0.5436819276213646,
+        "top_positive_features": [
+            {
+                "feature": "Rolling_Volatility_20",
+                "feature_value": 0.3116962043430333,
+                "shap_value": 0.037485275715589544,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Lag_Return_1",
+                "feature_value": -0.0007200427073957849,
+                "shap_value": 0.02658174857497217,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Volume_Change",
+                "feature_value": -0.1426150457233275,
+                "shap_value": 0.024734105467796308,
+                "impact": "Positive"
+            },
+            {
+                "feature": "Daily_Return",
+                "feature_value": -0.0031826389675870814,
+                "shap_value": 0.024059519171714783,
+                "impact": "Positive"
+            },
+            {
+                "feature": "MACD_Signal",
+                "feature_value": 53.337557771450584,
+                "shap_value": 0.017262617498636224,
+                "impact": "Positive"
+            }
+        ],
+        "top_negative_features": [
+            {
+                "feature": "MACD",
+                "feature_value": 48.61963579188523,
+                "shap_value": -0.08509927645325666,
+                "impact": "Negative"
+            },
+            {
+                "feature": "ROC_12",
+                "feature_value": 4.69883317565436,
+                "shap_value": -0.041860980540514015,
+                "impact": "Negative"
+            },
+            {
+                "feature": "OBV",
+                "feature_value": 1518974007.0,
+                "shap_value": -0.03303870067000389,
+                "impact": "Negative"
+            },
+            {
+                "feature": "Close",
+                "feature_value": 1660.0,
+                "shap_value": -0.03126158997416495,
+                "impact": "Negative"
+            },
+            {
+                "feature": "MACD_Histogram",
+                "feature_value": -4.717921979565354,
+                "shap_value": -0.028709269911050772,
+                "impact": "Negative"
+            }
+        ]
+    }
+]

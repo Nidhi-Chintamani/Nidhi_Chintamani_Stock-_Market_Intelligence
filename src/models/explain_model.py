@@ -451,7 +451,7 @@ def save_report(
         "model": metadata["selected_model"],
         "method": "SHAP Permutation Explainer",
         "output_space": "Upward class probability",
-        "prediction_horizon": "5 trading days",
+        "prediction_horizon": "1 trading day",
         "observations_explained": len(sample),
         "stocks_explained": len(explanations),
         "top_10_features": (

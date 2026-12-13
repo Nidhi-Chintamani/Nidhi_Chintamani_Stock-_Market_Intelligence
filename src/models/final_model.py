@@ -29,10 +29,16 @@ from sklearn.metrics import (
 
 from xgboost import XGBClassifier
 
-from tune_hyperparameters import (
-    load_training_data,
-    create_cv_splits,
-)
+try:
+    from .tune_hyperparameters import (
+        load_training_data,
+        create_cv_splits,
+    )
+except ImportError:
+    from tune_hyperparameters import (
+        load_training_data,
+        create_cv_splits,
+    )
 
 
 # ==========================================
@@ -54,7 +60,7 @@ PARAMS_PATH = (
 REPORT_DIR.mkdir(parents=True, exist_ok=True)
 MODEL_DIR.mkdir(parents=True, exist_ok=True)
 
-TARGET = "Target_5D"
+TARGET = "Target_1D"
 RANDOM_STATE = 42
 
 logging.basicConfig(
@@ -375,7 +381,7 @@ def save_outputs(
     metadata = {
         "selected_model": model_name,
         "target": TARGET,
-        "prediction_horizon": "5 trading days",
+        "prediction_horizon": "1 trading day",
         "feature_columns": features,
         "feature_count": len(features),
         "selection_cv_roc_auc": float(
