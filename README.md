@@ -96,3 +96,5 @@ Public deployment notes are in [`DEPLOYMENT.md`](DEPLOYMENT.md).
 ## Project record
 
 The phase-by-phase assessment and measured results are in [`reports/capstone_completion_report.md`](reports/capstone_completion_report.md). The presentation structure is in [`reports/presentation_outline.md`](reports/presentation_outline.md).
+
+A formatted submission PDF is available at [`output/pdf/Nidhi_Chintamani_IIQF_Capstone_Report.pdf`](output/pdf/Nidhi_Chintamani_IIQF_Capstone_Report.pdf). It can be regenerated with `python scripts/build_report_pdf.py`.
