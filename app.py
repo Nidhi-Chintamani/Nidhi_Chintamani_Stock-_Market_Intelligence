@@ -15,7 +15,8 @@ from config.project_metadata import (
 
 ROOT = Path(__file__).resolve().parent
 REPORTS = ROOT / "data/reports"
-FEATURES = ROOT / "data/processed/features/all_stocks_features.csv"
+FEATURES = ROOT / "data/processed/features/dashboard_features.csv"
+FULL_FEATURES = ROOT / "data/processed/features/all_stocks_features.csv"
 
 st.set_page_config(page_title=PROJECT_TITLE, page_icon="📈", layout="wide")
 
@@ -40,7 +41,7 @@ required = [
     REPORTS / "portfolio/portfolio_metrics.csv",
     REPORTS / "recommendations/balanced_recommendations.csv",
     REPORTS / "explainability/shap_feature_importance.csv",
-    FEATURES,
+    FEATURES if FEATURES.exists() else FULL_FEATURES,
 ]
 if not all(path.exists() for path in required):
     st.warning("Run the research pipeline before opening the dashboard.")
@@ -51,7 +52,7 @@ portfolio = load_csv(REPORTS / "portfolio/portfolio_metrics.csv")
 weights = load_csv(REPORTS / "portfolio/portfolio_weights.csv")
 recommendations = load_csv(REPORTS / "recommendations/balanced_recommendations.csv")
 shap = load_csv(REPORTS / "explainability/shap_feature_importance.csv")
-features = load_csv(FEATURES,)
+features = load_csv(FEATURES if FEATURES.exists() else FULL_FEATURES)
 predictions_path = REPORTS / "modeling/final_model_predictions.csv"
 predictions = load_csv(predictions_path) if predictions_path.exists() else pd.DataFrame()
 
